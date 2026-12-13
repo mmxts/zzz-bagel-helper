@@ -5,8 +5,8 @@
   "version": "0.2.12",
   "versionCode": 26,
   "author": {
-    "name": "mmxs",
-    "url": "https://github.com/mmxs"
+    "name": "mmxts",
+    "url": "https://github.com/mmxts"
   },
   "risk": [
     "automation",
@@ -18,5 +18,5 @@
     "minCoreApiVersion": 1,
     "python": ">=3.11"
   },
-  "homepage": "https://github.com/mmxs/zzz-bagel-helper"
+  "homepage": "https://github.com/mmxts/zzz-bagel-helper"
 }

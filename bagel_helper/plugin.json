@@ -1,0 +1,22 @@
+{
+  "id": "bagel_helper",
+  "name": "贝果助手增强",
+  "summary": "手动跑贝果计划时的辅助：靠近高价值箱子自动开箱、按规则自动拾取与整理背包。",
+  "version": "0.2.12",
+  "versionCode": 26,
+  "author": {
+    "name": "mmxs",
+    "url": "https://github.com/mmxs"
+  },
+  "risk": [
+    "automation",
+    "ocr",
+    "filesystem"
+  ],
+  "compatibility": {
+    "minAppVersion": "0.0.0",
+    "minCoreApiVersion": 1,
+    "python": ">=3.11"
+  },
+  "homepage": "https://github.com/mmxs/zzz-bagel-helper"
+}
